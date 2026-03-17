@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faizan Manzoor — Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <!-- Hero / Profile -->
+        <section class="hero">
+            <img src="profile.svg" alt="Faizan Manzoor" class="profile-pic">
+            <h1>Faizan Manzoor</h1>
+            <p class="tagline">Software Developer &amp; Creative Thinker</p>
+        </section>
+
+        <!-- Bio Links -->
+        <section id="links" class="links">
+            <h2>Links</h2>
+            <div class="link-list">
+                <a href="https://github.com/faizanmanzooor" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://linkedin.com/in/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://twitter.com/" target="_blank" rel="noopener">Twitter / X</a>
+                <a href="mailto:hello@example.com">Email Me</a>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="projects">
+            <h2>Projects</h2>
+            <div class="project-grid">
+                <article class="project-card">
+                    <h3>Project One</h3>
+                    <p>A brief description of the project and the technologies used.</p>
+                    <a href="#" target="_blank" rel="noopener">View Project &rarr;</a>
+                </article>
+                <article class="project-card">
+                    <h3>Project Two</h3>
+                    <p>A brief description of the project and the technologies used.</p>
+                    <a href="#" target="_blank" rel="noopener">View Project &rarr;</a>
+                </article>
+                <article class="project-card">
+                    <h3>Project Three</h3>
+                    <p>A brief description of the project and the technologies used.</p>
+                    <a href="#" target="_blank" rel="noopener">View Project &rarr;</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section id="contact" class="contact">
+            <h2>Get in Touch</h2>
+            <form id="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required placeholder="Your name">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required placeholder="you@example.com">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required placeholder="Say hello..."></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+            <p id="form-status" class="form-status" hidden></p>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 Faizan Manzoor. All rights reserved.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
