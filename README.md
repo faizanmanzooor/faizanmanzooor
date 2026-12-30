@@ -1,12 +1,10 @@
-- 👋 Hi, I’m @faizanmanzooor
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# Hi, I'm Faizan 👋
 
-<!---
-faizanmanzooor/faizanmanzooor is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm a full-stack developer based in the UK. I build web apps, WordPress plugins and payment systems.
+
+- 🔭 **Working on:** web apps in Next.js
+- 🧩 **Open source:** [wp-stripe-plans-kit](https://github.com/faizanmanzooor/wp-stripe-plans-kit), tiered plans and Stripe Checkout for WordPress
+- 🎨 **Interested in:** product design, motion design and AI tools
+- 🤝 **Open to:** collaborating on WordPress, Stripe and SaaS projects
+
+**Tools I use:** PHP · WordPress · JavaScript · Next.js · Stripe · Elementor · Vercel
